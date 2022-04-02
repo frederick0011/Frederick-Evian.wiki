@@ -1,27 +1,31 @@
-Welcome to the Frederick-Evian wiki!
+   #                                              Peoples research about Frederick Evian
 
 
- Contents
-1.Experience So Far
+#  Contents
 
-2.Who is Frederick Evian
+# 1.Experience So Far
 
-3 Early Life
+# 2.Who is Frederick Evian
 
-4 Career
+# 3 Early Life
 
-5 Personal Life
+# 4 Career
 
-6. MAKE APPOINTMENT
+# 5 Personal Life
+
+# 6. MAKE APPOINTMENT
 
 ***
 
 
-......Experience So Far:```
+##  Experience So Far:```
 
 Today, Frederick Evian experience and management skills ensure that quality, safety and customer service is achieved by the company every day, on every project. He is known among Team Members and clients for fostering collaboration that leads to successful problem-solving and the construction of buildings that become sources of pride and satisfaction.
-Background
-Who is Frederick Evian
+Background.
+
+
+
+## Who is Frederick Evian
 
 
 
@@ -37,21 +41,21 @@ A construction veteran with more than 25 years in the industry, Frederick specia
 
 
 
-Early Life
+## Early Life
 
 Frederick is the only son of his parents, lost his father when he was young, grew up with his mother, he studied at the University of Toronto for an MTA certificate. graduated from Oklahoma State University with an MBA. later continued his studies in California, where he received the title of Certified Plant Engineer. received his Bachelor in Construction Management, he received a B.S.C.E. and M.S.C.E. He also graduated from the Stanford Executive Program in 2009.
 
-Career
+## Career
 
 Frederick Evian continues to build a robust general contracting firm known for its commitment to quality and professionalism, Frederick provides strategic vision and oversight. He takes great pride in making a positive impact in the construction industry, exceeding client expectations and making Frederick Construction General Contractors a truly exceptional place to work. He is responsible for the development and implementation of both short- and long‐term company-wide strategies to ensure Frederick Construction growth, effectiveness, sustainability. Frederick has spent nearly his entire career, thirty years, in the energy and construction industries. He has founded several companies during that period. As founder of Frederick Construction with experience in the construction industry with extensive Institutional and Construction project portfolios as well as experience managing large, complex multi-use development projects. Frederick began his career as an Assistant Project Manager and evolved into positions including Director of Project Controls and Project Executive for notable Canadian Natural Resources Limited CNRL Firms. Working in both Union and Open Shop environments, he has a vast understanding of construction projects. Frederick is a LEED Accredited Professional and Licensed Construction Supervisor. He has been a member of the Plymouth Building Committee since 2000. Frederick Construction was founded in 1990 but became known in 2003, Frederick Construction, General Contractors, If you need to build something and it is important that it is done right and done on time, then you are a match for us. We provide solutions, we don’t just build stuff. We are your Construction Advisor - this means that we are the manager that hires out all designers and consultants, gets all necessary permits pulled, sets a project budget, creates a master schedule, and provides you with a set of buildable construction drawings in your hand. And then, we make your vision come to life. Understanding the needs of our clients and guiding them through their vision to the final product is our specialty. While we do offer traditional “contractor services,” what sets us apart from our competitors is that we will help you find the best solution - one that is authentic and values both your time and ours - because we care about your future and ours.
 
-Personal Life
+## Personal Life
 
 Frederick Evian is the proud father of a son named Tyler. His enthusiasm and self-confidence have brought him so far in project management worldwide. He has been found to be very enjoyable to work with and has had great results. Frederick hires engineers to work with him at his company. He founded Frederick Construction himself. Frederick Construction is a small, growing company.
 
 
 
-BOOK AN APPOINTMENT WITH FREDERICK ON...
+## BOOK AN APPOINTMENT WITH FREDERICK ON...
 
 Whatsapp..+49-163-918-4093
 
